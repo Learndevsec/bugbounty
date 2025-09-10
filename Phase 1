@@ -1,0 +1,119 @@
+Here is a concrete 8‑week Phase 1 plan to **start** building bug bounty foundations with weekly tasks, labs, and KPIs focused on IDOR/XSS/SQLi and strong reporting discipline.[1]
+
+## Week 1
+Begin with Burp Suite setup and the Web Security Academy “Getting started” flow to establish the test workflow and progress tracking.[2][3]
+Draft a reusable reporting template using platform-grade guidelines to reduce triage friction from the outset.[4][5]
+
+- Install Burp Suite and complete the “Getting started with Burp Suite” interactive tutorial.[3]
+- Create a Web Security Academy account and finish “Getting started,” then solve 2 Apprentice labs of any topic to validate the setup.[6][2]
+- Draft a report template with sections: Summary, Scope, Steps to Reproduce, Impact, Evidence, Severity/CVSS, Remediation.[5][4]
+- Deliverables: Burp working with interception and Repeater, Academy progress screenshot, and a saved report template.[1][3]
+
+## Week 2
+Focus on access control fundamentals and IDOR testing workflow to build a repeatable approach for Broken Access Control.[7][8]
+Use Burp Intruder to systematically enumerate object identifiers and confirm authorization checks across variants.[9][10]
+
+- Study “Testing for IDORs” and the access control topic overview, then solve 2 IDOR labs.[11][8]
+- Build a small Intruder payload list (IDs, UUIDs, predictable patterns) and practice pitchfork/cluster bomb modes.[10][9]
+- Update the report template with an IDOR-specific impact narrative and evidence examples.[4][5]
+- Deliverables: 2 solved IDOR labs, Intruder config notes, and one full mock IDOR report from a lab.[12][9]
+
+## Week 3
+Cover XSS fundamentals, contexts, and exploitation patterns to accelerate triage-ready PoCs.[11]
+Create a payload notebook grouped by context to speed up testing and reporting.[11]
+
+- Complete Reflected, Stored, and DOM XSS tutorial pages and solve at least 3 XSS labs.[11]
+- Note CSP behaviors and input/output encoding nuances from Academy materials for future bypass attempts.[11]
+- Deliverables: 3 solved XSS labs and a curated payload notebook per context.[11]
+
+## Week 4
+Build core SQLi skills with error‑based, UNION‑based, and blind techniques using the Academy’s SQL injection learning path.[13]
+Capture a step‑by‑step checklist for enumeration, extraction, and blind probing to reuse on real scopes.[11]
+
+- Work through the SQLi learning path intro and solve 3 SQLi labs spanning basic to blind scenarios.[13][11]
+- Record UNION/ORDER BY/detection workflows and typical payload sequences as a personal checklist.[11]
+- Deliverables: 3 solved SQLi labs and a SQLi testing checklist integrated into notes.[13]
+
+## Week 5
+Study authentication weaknesses and CSRF fundamentals to understand session handling and state‑changing protections.[11]
+Practice differentiating XSS versus CSRF impacts and validation bypasses to improve severity reasoning.[11]
+
+- Read Authentication and CSRF modules, including SameSite and token validation bypass content, then solve 2 labs.[11]
+- Extend the report template with “Business impact” examples for auth/CSRF scenarios.[4]
+- Deliverables: 2 solved labs and auth/CSRF severity reasoning notes.[11]
+
+## Week 6
+Cover SSRF and blind SSRF to build high‑impact chains for internal network access and metadata exposure.[11]
+Practice detection and out‑of‑band confirmation workflows to prepare for real‑world triage.[11]
+
+- Study SSRF and Blind SSRF topics and solve 2 SSRF labs.[11]
+- Add an SSRF test matrix: protocols tried, egress behaviors, DNS callbacks, and metadata endpoints.[11]
+- Deliverables: 2 solved SSRF labs and an SSRF test matrix added to notes.[11]
+
+## Week 7
+Learn business logic flaws and revisit access control privilege escalation patterns to strengthen impact narratives.[11]
+Write one full mock report from an Academy lab using platform‑style guidelines.[5][4]
+
+- Complete Business Logic and Access Control topic pages, then solve 2 relevant labs.[11]
+- Produce a full mock report with clean repro steps, screenshots, and remediation suggestions.[5][4]
+- Deliverables: 2 solved labs and 1 complete mock report.[4][11]
+
+## Week 8
+Run a mini‑capstone: pick a small set of topics (IDOR/XSS/SSRF) and attempt an end‑to‑end chain across unsolved labs.[11]
+Submit two polished mock reports to validate clarity, impact framing, and evidence quality.[5][4]
+
+- Select 4–6 unsolved labs across the chosen topics and aim to chain two issues where feasible.[11]
+- Produce two full reports emphasizing severity rationale and remediation clarity.[4][5]
+- Deliverables: 4–6 solved labs, 2 polished mock reports, and a reflection on testing gaps.[4][11]
+
+## Weekly KPIs
+Aim to complete Apprentice and a subset of Practitioner labs each week as PortSwigger recommends progressing through these levels.[6]
+Track Academy progress and maintain a lab‑to‑report conversion rate where at least one lab per week is written up as a full mock report.[1][4]
+
+## Daily cadence (60–90 minutes)
+- 30–45 min labs: follow Academy learning paths and mark progress.[14][1]
+- 20–30 min tooling: practice Burp Proxy/Repeater/Intruder on the current topic.[15][3]
+- 10–15 min reporting: update the template with examples from the day’s lab.[5][4]
+
+## Tools to use now
+Start with Burp “Getting started” and basic Intruder use to build speed and accuracy in parameter testing.[3][10]
+Use the Academy’s structured learning paths to keep scope disciplined while covering high‑value web classes.[14][1]
+
+## Setup checklist today
+- Install and launch Burp, verify intercept and HTTP history.[3]
+- Create a Web Security Academy account and finish the “Getting started” page.[2]
+- Save a first‑draft report template mapped to industry guidance.[5][4]
+- Open “Testing for IDORs” and bookmark Access Control and IDOR labs.[8][11]
+- Bookmark Academy Learning Paths for ongoing structure.[14]
+
+## Proof‑of‑work artifacts
+Maintain a single folder containing progress screenshots, solved‑lab notes, Burp project files, and finalized mock reports for portfolio use.[1][3]
+Ensure each mock report includes severity reasoning and remediation language aligned to common reviewer expectations.[4][5]
+
+Ready to begin Week 1 now: install Burp and complete the “Getting started” tutorial, create the Academy account, and draft the reporting template before attempting two Apprentice labs.[2][3][4]
+
+[1](https://portswigger.net/web-security)
+[2](https://portswigger.net/web-security/getting-started)
+[3](https://portswigger.net/burp/documentation/desktop/getting-started)
+[4](https://www.intigriti.com/researchers/hackademy/how-to-write-a-good-report)
+[5](https://bughunters.google.com)
+[6](https://portswigger.net/web-security/all-topics)
+[7](https://portswigger.net/web-security/access-control/idor)
+[8](https://portswigger.net/burp/documentation/desktop/testing-workflow/access-controls/testing-for-idors)
+[9](https://portswigger.net/burp/documentation/desktop/tools/intruder/getting-started)
+[10](https://portswigger.net/burp/documentation/desktop/tools/intruder)
+[11](https://portswigger.net/web-security/all-materials)
+[12](https://portswigger.net/web-security/access-control/lab-insecure-direct-object-references)
+[13](https://portswigger.net/web-security/learning-paths/sql-injection)
+[14](https://portswigger.net/web-security/learning-paths)
+[15](https://portswigger.net/burp/pro/video-tutorials)
+[16](https://portswigger.net/blog/new-learning-paths-from-the-web-security-academy)
+[17](https://www.pynt.io/learning-hub/burp-suite-guides/burp-suite-tutorial-intercepting-modifying-scanning-http-traffic)
+[18](https://armur.ai/bug-bounty-hunting/prev/prev/bug-bounty-report-writing/)
+[19](https://infosecwriteups.com/how-to-write-an-effective-bug-bounty-report-tips-structure-and-examples-3248d81dd759)
+[20](https://www.reddit.com/r/bugbounty/comments/1goqy4q/how_to_start_with_portswigger/)
+[21](https://www.youtube.com/watch?v=QiNLNDSLuJY)
+[22](https://cyberhub.sa/posts/4645)
+[23](https://github.com/0xHunterr/The-Nen-Book/blob/main/bug_hunting/writing_a_good_report.md)
+[24](https://gogetsecure.com/bug-bounty-reports/)
+[25](https://thehackerish.com/bug-bounty-reports-that-stand-out-how-to-write-one/)
